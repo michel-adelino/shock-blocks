@@ -3,7 +3,7 @@ import { readStore, writeStore } from '../game/storage'
 
 /** Every sound is synthesized with Web Audio, so there are no asset files. */
 
-const MUTE_KEY = 'electro-block:muted'
+const MUTE_KEY = 'shock-blocks:muted'
 const MASTER = 0.32
 
 let ctx: AudioContext | null = null

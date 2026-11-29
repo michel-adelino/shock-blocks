@@ -5,7 +5,7 @@ import { shockLabel } from './scoring'
 import { readStore, writeStore } from './storage'
 import { Store } from './store'
 
-const BEST_KEY = 'electro-block:best'
+const BEST_KEY = 'shock-blocks:best'
 
 export const loadBest = (): number => Number(readStore(BEST_KEY) ?? 0) || 0
 

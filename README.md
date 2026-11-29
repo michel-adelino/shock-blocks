@@ -1,7 +1,6 @@
-# Electro Block — Phase 1 web prototype
+# Shock Blocks
 
-A playable web prototype of **Electro Block**, a competitive 7×7 block puzzle game. It is built to show
-the gameplay, look and feel before the Unity build.
+**Shock Blocks** is a competitive 7×7 block puzzle game for the web, played in portrait on phone or desktop.
 
 ## Run it
 

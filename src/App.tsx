@@ -11,7 +11,7 @@ import './styles/game.css'
 
 type Screen = 'menu' | 'classic' | 'battle'
 
-const DIFF_KEY = 'electro-block:difficulty'
+const DIFF_KEY = 'shock-blocks:difficulty'
 const loadDifficulty = (): Difficulty => {
   const v = readStore(DIFF_KEY)
   return v === 'easy' || v === 'hard' ? v : 'normal'
@@ -49,11 +49,11 @@ export default function App() {
 
   return (
     <div className="stage">
-      <aside className="pitch" aria-label="About this prototype">
+      <aside className="pitch" aria-label="About Shock Blocks">
         <div className="pitch__logo">
-          <span className="title__a">ELECTRO</span> <span className="title__b">BLOCK</span>
+          <span className="title__a">SHOCK</span> <span className="title__b">BLOCKS</span>
         </div>
-        <p className="pitch__lead">Phase 1 · playable prototype</p>
+        <p className="pitch__lead">Competitive 7×7 block puzzle</p>
         <ul className="pitch__list">
           {FEATURES.map((f) => (
             <li key={f}>{f}</li>

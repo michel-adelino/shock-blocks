@@ -5,7 +5,7 @@ import { loadBest } from '../game/classicGame'
 import { bus } from '../game/events'
 import { makePiece } from '../game/pieces'
 import type { Side } from '../game/types'
-import { BoltIcon, SoundIcon } from './Icons'
+import { SoundIcon } from './Icons'
 import { PieceView } from './PieceView'
 
 interface Props {
@@ -49,9 +49,6 @@ export function MainMenu({ difficulty, onDifficulty, onPlay, muted, onToggleMute
   return (
     <div className="screen menu">
       <div className="menu__top">
-        <span className="menu__kicker">
-          <BoltIcon /> PHASE 1 · PLAYABLE PROTOTYPE
-        </span>
         <button type="button" className="icon-btn" onClick={onToggleMute} aria-label={muted ? 'Unmute' : 'Mute'}>
           <SoundIcon muted={muted} />
         </button>
@@ -59,8 +56,8 @@ export function MainMenu({ difficulty, onDifficulty, onPlay, muted, onToggleMute
 
       <div className="menu__hero">
         <h1 className="title" ref={titleRef}>
-          <span className="title__a">ELECTRO</span>
-          <span className="title__b">BLOCK</span>
+          <span className="title__a">SHOCK</span>
+          <span className="title__b">BLOCKS</span>
         </h1>
         <p className="menu__tag">Competitive 7×7 block puzzle</p>
       </div>
